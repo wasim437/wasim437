@@ -1,58 +1,28 @@
-# 👋 Hey, I’m Mohamed Wasim A
+# Mohamed Wasim A
 
-AI/ML Engineer 🤖 | GenAI Developer ✨ | Micro SaaS Creator 💻 | digital marketting 
+**AI/ML engineer and generative AI developer · UAE**
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHQzNzFxMW15YTMyam84M2lreWE4a2NjdDAwbmN5N2huaHpveGZsZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/scZPhLqaVOM1qG4lT9/giphy.gif" width="400" alt="fun coding animation"/>
-</p>
+I build tools that help people find answers in documents and automate repetitive work. Two problems I’ve worked on are finding the right diagram in a long PDF and writing a useful email before a first client call.
 
----
+## Featured work
 
-## 🎮 What I “accidentally” do
-- Train AI to think so humans can nap 😴  
-- Automate boring stuff like a mad scientist 🧪  
-- Build chatbots that are sassier than me 😏  
-- Debugging? Nah, that’s just boss-level gaming 🎮  
-- Occasionally summon LLaMA3 or HuggingFace for fun 🐻✨  
-- Turn coffee ☕ into code and chaos 🌪️  
+### [Search a PDF with text or an image](https://github.com/wasim437/Multimodal-PDF-Chatbot-with-Milvus-CLIP-and-Gemini)
 
----
+A user can ask a question or upload an image. I use CLIP to represent text and images in the same search space, Milvus to retrieve relevant passages and figures, and Gemini to answer from that material.
 
-## 🛠️ My Playground
-Python 🐍 | TensorFlow ⚡ | PyTorch 🔥 | HuggingFace 🐻 | Streamlit 🖥️ | n8n ⚙️  | Micro SaaS 💻 | SEO 📈  
+### [Send a personalized email when someone books a call](https://github.com/wasim437/Cal.com-AI-Pre-Call-Automation-Workflow)
 
----
+I built an n8n workflow that reads a new Cal.com booking, looks up the company and uses Gemini to draft a pre-call email. It connects Google Sheets and Gmail to keep the booking details and send the message.
 
-## ⚡ Fun Stats
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=wasim437&color=green" alt="profile views"/>
-  <img src="https://img.shields.io/github/followers/wasim437?label=Followers&style=social" alt="github followers"/>
-  <img src="https://img.shields.io/github/stars/wasim437?style=social" alt="github stars"/>
-</p>
+## More projects
 
----
+| Repository | What I built |
+| --- | --- |
+| [Business card scanner](https://github.com/wasim437/EXTRACTING-BUSINESS-CARD-DATA-WITH-OCR-) | An EasyOCR pipeline that extracts names, companies and contact details from card photos and stores the results in SQL. |
+| [YouTube analytics](https://github.com/wasim437/youtube-data-harvesting-and-warehousing) | A data pipeline and dashboard for comparing channel engagement and video performance. |
+| [PhonePe Pulse dashboard](https://github.com/wasim437/phonepe_plus_data_visulaization_and_exploration) | An interactive view of transaction patterns built with Pandas, PostgreSQL and Plotly. |
+| [Market research assistant](https://github.com/wasim437/Stock-_Analysis-_Agent) | A team of Agno agents that gathers company data and news, summarizes headlines and lists sources. |
 
-## 🕹 My Projects (Where AI Gets Weird)
-- **Multimodal PDF Chatbot** – Ask PDFs anything 📚🖼️  
-- **YouTube Data Ninja** – Scraping with style 🥷  
-- **GenAI Video Maker** – Turn images into cinematic chaos 🎬  
-- **Interactive Dashboards** – Where charts feel like mini-games 🎮  
+I also build CRM tools, travel websites and small business applications. My freelance work includes search optimization and campaign analytics.
 
-
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXhnZWE3YWVwbXh6MjRsYWJmenRlbWdxM3l0M24wMTZxemJjN2pyMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9dg/IYojx4XGB2xqlQUhdw/giphy.gif" width="400" alt="fun project animation"/>
-</p>
-
----
-
-## 💡 Motto
-“Automate everything, confuse humans, blame the AI.” 😏  
-
----
-
-### 🔗 Let’s Connect
-<p align="center">
-  <a href="https://linkedin.com/in/mohamed-wasim-227171260" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="linkedin"/></a>
-  <a href="https://github.com/wasim437" target="_blank"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="github"/></a>
-  <a href="mailto:wasimmisaw437@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-Write-red?style=for-the-badge&logo=gmail" alt="email"/></a>
-</p>
+[Email](mailto:wasimmisaw437@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-wasim-itswasimhere----/) · [Medium](https://medium.com/@wasimmisaw437)
