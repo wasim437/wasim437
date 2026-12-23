@@ -1,28 +1,30 @@
 # Mohamed Wasim A
 
-**AI/ML engineer and generative AI developer · UAE**
+**AI/ML Engineer · Generative AI & business automation · UAE**
 
-I build tools that help people find answers in documents and automate repetitive work. Two problems I’ve worked on are finding the right diagram in a long PDF and writing a useful email before a first client call.
+I build software that helps teams find information, respond to customers and manage sales. My work spans multimodal search, AI agents, CRM platforms and data dashboards.
 
-## Featured work
+## Experience
 
-### [Search a PDF with text or an image](https://github.com/wasim437/Multimodal-PDF-Chatbot-with-Milvus-CLIP-and-Gemini)
+**AI Engineer · aXtrLabs** &nbsp; June–September 2025  
+I developed a document assistant and more than ten automation workflows with Python and n8n. I also worked on video generation and wearable sensor analysis.
 
-A user can ask a question or upload an image. I use CLIP to represent text and images in the same search space, Milvus to retrieve relevant passages and figures, and Gemini to answer from that material.
+**Independent developer**  
+I build CRM tools, travel and logistics websites, and integrations for scheduling and customer communication. I also work on SEO, paid campaigns and analytics.
 
-### [Send a personalized email when someone books a call](https://github.com/wasim437/Cal.com-AI-Pre-Call-Automation-Workflow)
+## Selected work
 
-I built an n8n workflow that reads a new Cal.com booking, looks up the company and uses Gemini to draft a pre-call email. It connects Google Sheets and Gmail to keep the booking details and send the message.
-
-## More projects
-
-| Repository | What I built |
+| Project | What it does |
 | --- | --- |
-| [Business card scanner](https://github.com/wasim437/EXTRACTING-BUSINESS-CARD-DATA-WITH-OCR-) | An EasyOCR pipeline that extracts names, companies and contact details from card photos and stores the results in SQL. |
-| [YouTube analytics](https://github.com/wasim437/youtube-data-harvesting-and-warehousing) | A data pipeline and dashboard for comparing channel engagement and video performance. |
-| [PhonePe Pulse dashboard](https://github.com/wasim437/phonepe_plus_data_visulaization_and_exploration) | An interactive view of transaction patterns built with Pandas, PostgreSQL and Plotly. |
-| [Market research assistant](https://github.com/wasim437/Stock-_Analysis-_Agent) | A team of Agno agents that gathers company data and news, summarizes headlines and lists sources. |
+| Multimodal PDF search | Matches text and images with CLIP and Milvus, then uses Gemini to answer questions about the document. |
+| Meeting automation | Turns a Cal.com booking into a personalized email with n8n, Gemini, Google Sheets and Gmail. |
+| Business card OCR | Extracts names, companies and contact details from photos and saves clean records in SQL. |
+| Video analytics | Collects YouTube data and compares audience engagement across channels and videos. |
+| Payments dashboard | Shows regional PhonePe Pulse transaction trends with PostgreSQL, Plotly and Streamlit. |
 
-I also build CRM tools, travel websites and small business applications. My freelance work includes search optimization and campaign analytics.
+## Tools
+
+**AI and data** · Python, SQL, PyTorch, TensorFlow, LangChain, Pandas, Power BI  
+**Applications and automation** · FastAPI, Streamlit, n8n, AWS, Docker, GitHub Actions
 
 [Email](mailto:wasimmisaw437@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-wasim-itswasimhere----/) · [Medium](https://medium.com/@wasimmisaw437)
