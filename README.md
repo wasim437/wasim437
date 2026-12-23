@@ -1,30 +1,37 @@
 # Mohamed Wasim A
 
-**AI/ML Engineer · Generative AI & business automation · UAE**
+**AI Engineer and Digital Transformation Specialist · Nawi Saadi Travel and Tourism · Dubai, UAE**
 
-I build software that helps teams find information, respond to customers and manage sales. My work spans multimodal search, AI agents, CRM platforms and data dashboards.
+I design and build software for travel teams. My work connects customer enquiries, document processing, quotations and follow-up in a single travel CRM.
+
+## Travel CRM
+
+I designed the architecture and wrote the application code using React, TypeScript, PostgreSQL and Supabase.
+
+- **Customer records.** I built a guided workflow for choosing a travel service, capturing documents and reviewing the client record.
+- **Document processing.** I integrated OCR and Gemini to extract details from passports, Emirates IDs and visas for staff review.
+- **Sales and operations.** I connected social enquiries to lead owners, follow-up tasks, PDF quotations and reporting dashboards.
+
+I also work on travel websites and digital marketing, including SEO, paid campaigns and analytics.
+
+## Other projects
+
+| Project | What I worked on |
+| --- | --- |
+| Reconcilio · In development | Designing a workflow to match bank transactions with invoices, receipts and ledger records, then flag discrepancies for review. |
+| Multimodal PDF search | Used CLIP and Milvus to retrieve text and images so Gemini could answer questions about a document. |
+| Meeting preparation | Connected Cal.com bookings to company research and personalized emails with n8n, Google Sheets, Gemini and Gmail. |
+| Business card OCR | Extracted contact details from card photos and stored structured records in SQL. |
+| Analytics dashboards | Built interactive views of YouTube engagement and PhonePe Pulse transactions with Python, PostgreSQL and Streamlit. |
 
 ## Experience
 
-**AI Engineer · aXtrLabs** &nbsp; June–September 2025  
-I developed a document assistant and more than ten automation workflows with Python and n8n. I also worked on video generation and wearable sensor analysis.
+**Independent developer and consultant · March 2025–present**
 
-**Independent developer**  
-I build CRM tools, travel and logistics websites, and integrations for scheduling and customer communication. I also work on SEO, paid campaigns and analytics.
+I build websites and automate business workflows. My work includes a logistics website for The Grace Express in Qatar, search optimization and campaign measurement.
 
-## Selected work
+**AI Engineer · aXtrLabs · 2025**
 
-| Project | What it does |
-| --- | --- |
-| Multimodal PDF search | Matches text and images with CLIP and Milvus, then uses Gemini to answer questions about the document. |
-| Meeting automation | Turns a Cal.com booking into a personalized email with n8n, Gemini, Google Sheets and Gmail. |
-| Business card OCR | Extracts names, companies and contact details from photos and saves clean records in SQL. |
-| Video analytics | Collects YouTube data and compares audience engagement across channels and videos. |
-| Payments dashboard | Shows regional PhonePe Pulse transaction trends with PostgreSQL, Plotly and Streamlit. |
-
-## Tools
-
-**AI and data** · Python, SQL, PyTorch, TensorFlow, LangChain, Pandas, Power BI  
-**Applications and automation** · FastAPI, Streamlit, n8n, AWS, Docker, GitHub Actions
+I developed document search and meeting automation tools, automated video generation with Google Veo and analyzed motion data from wearable sensors.
 
 [Email](mailto:wasimmisaw437@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-wasim-itswasimhere----/) · [Medium](https://medium.com/@wasimmisaw437)
